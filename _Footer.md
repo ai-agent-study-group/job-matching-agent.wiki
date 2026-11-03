@@ -1,1 +1,1 @@
-[🏠 Home](Home) · [🐙 GitHub Repo](https://github.com/ai-agent-study-group/job-matching-agent) · [📋 Project Board](https://github.com/orgs/ai-agent-study-group/projects) · [💬 Discord](https://discord.com)
+[🏠 Home](Home) · [🐙 GitHub Repo](https://github.com/ai-agent-study-group/job-matching-agent) · [📋 Project Board](https://github.com/orgs/ai-agent-study-group/projects) · [💬 Discord](https://discord.gg/vZv3Rtkqp)
