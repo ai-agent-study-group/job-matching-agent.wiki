@@ -674,9 +674,9 @@ svg#dia { pointer-events: none; }
   const data = JSON.parse(document.getElementById('diagram-data').textContent);
   const byId = Object.fromEntries(data.nodes.map(n => [n.id, n]));
   const svg = document.getElementById('dia');
-  const built = new Set(["g-service", "s-job", "s-source", "p-in-source", "p-in-job", "p-source", "d-profile", "d-job", "g-mcp", "i-server", "g-agent", "a-profile", "g-api", "g-source", "g-src-api", "o-ba", "o-fh", "x-ai", "x-llm", "x-fe", "x-ba", "x-fh", "m-main"]);
+  const built = new Set(["g-service", "s-job", "s-source", "p-in-source", "p-in-job", "p-source", "d-profile", "d-job", "d-source", "g-mcp", "i-server", "g-agent", "a-profile", "g-api", "g-source", "g-src-api", "o-ba", "o-fh", "x-ai", "x-llm", "x-fe", "x-ba", "x-fh", "m-main"]);
   const builtEdges = new Set(["e-ai-mcp", "e-mcp-in-source", "e-mcp-in-job", "e-svc-impl-source", "e-svc-impl-job", "e-service-source", "e-source-impl", "e-ba", "e-fh", "e-agent-llm"]);
-  const tickets = {"d-profile": ["done", "#13"], "d-job": ["done", "#11"], "d-source": ["open", "#33"], "p-in-source": ["done", "#9"], "p-in-job": ["done", "#12"], "p-source": ["done", "#11"], "s-job": ["done", "#12"], "s-source": ["done", "#9"], "i-server": ["done", "#12 · #9"], "g-mcp": ["open", "/mcp #38 · #39"], "a-profile": ["done", "#13"], "g-api": ["open", "#14 · #44"], "o-ba": ["done", "#11 · #25"], "o-fh": ["done", "#15 · #36"], "x-fe": ["open", "#7"]};
+  const tickets = {"d-profile": ["done", "#13"], "d-job": ["done", "#11"], "d-source": ["done", "#33"], "p-in-source": ["done", "#9"], "p-in-job": ["done", "#12"], "p-source": ["done", "#11"], "s-job": ["done", "#12"], "s-source": ["done", "#9"], "i-server": ["done", "#12 · #9"], "g-mcp": ["open", "/mcp #38 · #39"], "a-profile": ["done", "#13"], "g-api": ["open", "#14 · #44"], "o-ba": ["done", "#11 · #25"], "o-fh": ["done", "#15 · #36"], "x-fe": ["done", "#7"]};
   svg.querySelectorAll('.node').forEach(g => {
     const n = byId[g.dataset.id];
     if (n.kind !== 'label' && !built.has(n.id)) g.classList.add('dim');
@@ -706,7 +706,7 @@ svg#dia { pointer-events: none; }
   legend.prepend(samples);
   const note = document.createElement('span');
   note.className = 'status-note';
-  note.textContent = "11/08 main 기준 · 진하게 그린 곳 = 구현됨 · 흐리게 그린 곳 = 아직 구현 안 됨 · AI 앱은 /mcp가 아직 없어서 stdio로 연결";
+  note.textContent = "11/10 main 기준 · 진하게 그린 곳 = 구현됨 · 흐리게 그린 곳 = 아직 구현 안 됨 · AI 앱은 /mcp가 아직 없어서 stdio로 연결";
   legend.prepend(note);
 })();
 </script>
