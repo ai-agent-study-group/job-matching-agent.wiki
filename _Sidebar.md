@@ -41,6 +41,7 @@
 **인프라(DevOps)**
 
 * [[구조 DevOps]]
+* [[Ticket 49 ‐ Logfire]]
 
 **기획·품질(PO/QA)**
 
