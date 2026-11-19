@@ -61,6 +61,24 @@
 - M3는 #61(프로필 도메인)과 #73(화면 흐름)이 먼저. #74(요청 흐름)가 정해져야 #69 · #70 설계가 끝남
 - M4는 M3에서 프로필과 검색이 돌아가고 평가(#72)로 도메인을 확인한 뒤 시작
 
+마일스톤마다 헥사고날 그림에서 바뀌거나 새로 생기는 곳 (주황 배지는 티켓 번호). 눌러서 고르기: [헥사고날 마일스톤](https://claude.ai/artifact/UajgVp2bJND2zsSaeK98SG)
+
+**M2 MCP 도구 · 배포**
+
+[![M2에서 바뀌는 곳: mcp/server.py, inbound/auth.py, WorkOS, main.py](assets/milestone/hexagon-m2.png)](assets/milestone/hexagon-m2.png)
+
+**M3 JMA 앱 · 검색**
+
+[![M3에서 바뀌는 곳: 도메인 criteria.py · profile.py, 프로필 · 검색 agent, 검색 포트, /api 라우트, FE 화면](assets/milestone/hexagon-m3.png)](assets/milestone/hexagon-m3.png)
+
+**M4 JMA 앱 · 매칭**
+
+[![M4에서 바뀌는 곳: 도메인 job.py · match.py, 공고 정리 · 매칭 agent, Repository와 PostgreSQL, Embedder, FE 결과 화면](assets/milestone/hexagon-m4.png)](assets/milestone/hexagon-m4.png)
+
+**M5 로그인 · 운영**
+
+[![M5에서 바뀌는 곳: inbound/auth.py, /api 라우트, WorkOS, FE 로그인](assets/milestone/hexagon-m5.png)](assets/milestone/hexagon-m5.png)
+
 티켓을 만드는 방식
 
 | 방식 | 어떻게 | 좋은 점 | 아쉬운 점 |  |
