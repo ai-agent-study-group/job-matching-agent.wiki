@@ -1,5 +1,5 @@
 <!-- 색: 파랑 #2a78d6 = 확정 · 주황 #fab219 = 미정 · 주황 점선(stroke-dasharray) = 추후 · 회색 #c3c2b7 = 선·외부 · 배경 #ededec -->
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" viewBox="0 0 760 396" role="img" aria-label="로드맵을 마일스톤으로 나누고, 티켓 하나가 PR 하나가 됨" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" width="944" height="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" viewBox="0 0 944 396" role="img" aria-label="로드맵을 마일스톤으로 나누고, 티켓 하나가 PR 하나가 됨" font-size="13">
   <rect width="100%" height="100%" rx="8" fill="#ffffff"/>
   <defs>
     <marker id="rm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -23,6 +23,7 @@
     <path d="M184 296H208" marker-end="url(#rm-arrow)"/>
     <path d="M368 296H392" marker-end="url(#rm-arrow)"/>
     <path d="M552 296H576" marker-end="url(#rm-arrow)"/>
+    <path d="M736 296H760" marker-end="url(#rm-arrow)"/>
   </g>
   <g id="step-roadmap">
     <rect x="24" y="76" width="150" height="48" rx="8" fill="#2e9e6a" fill-opacity="0.1" stroke="#2e9e6a" stroke-width="1.75"/>
@@ -65,17 +66,24 @@
   </g>
   <g id="m3">
     <rect x="392" y="248" width="160" height="96" rx="8" fill="#fab219" fill-opacity="0.1" stroke="#fab219" stroke-width="1.75"/>
-    <text x="408" y="270" font-weight="600" fill="#141413">M3 · JMA 앱</text>
+    <text x="408" y="270" font-weight="600" fill="#141413">M3 · JMA 앱 · 검색</text>
     <text x="408" y="292" font-size="11.5" fill="#141413">프로필 · 검색 agent</text>
-    <text x="408" y="310" font-size="11.5" fill="#141413">공고 정리 · 매칭 agent</text>
-    <text x="408" y="328" font-size="11.5" fill="#141413">/api · FE 화면</text>
+    <text x="408" y="310" font-size="11.5" fill="#141413">화면 흐름 · 프로필 · 조건</text>
+    <text x="408" y="328" font-size="11.5" fill="#141413">웹에서 공고 목록까지</text>
   </g>
   <g id="m4">
-    <rect x="576" y="248" width="160" height="96" rx="8" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="1.75"/>
-    <text x="592" y="270" font-weight="600" fill="#141413">M4 · 로그인 · 저장</text>
-    <text x="592" y="292" font-size="11.5" fill="#141413">JMA 앱 로그인</text>
-    <text x="592" y="310" font-size="11.5" fill="#141413">/api 보호</text>
-    <text x="592" y="328" font-size="11.5" fill="#141413">공고 · 임베딩 DB 저장</text>
+    <rect x="576" y="248" width="160" height="96" rx="8" fill="#fab219" fill-opacity="0.1" stroke="#fab219" stroke-width="1.75"/>
+    <text x="592" y="270" font-weight="600" fill="#141413">M4 · JMA 앱 · 매칭</text>
+    <text x="592" y="292" font-size="11.5" fill="#141413">공고 정리 · 매칭 agent</text>
+    <text x="592" y="310" font-size="11.5" fill="#141413">결과 화면 · 공고 DB 저장</text>
+    <text x="592" y="328" font-size="11.5" fill="#141413">점수와 요건별 근거</text>
+  </g>
+  <g id="m5">
+    <rect x="760" y="248" width="160" height="96" rx="8" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="1.75"/>
+    <text x="776" y="270" font-weight="600" fill="#141413">M5 · 로그인 · 운영</text>
+    <text x="776" y="292" font-size="11.5" fill="#141413">JMA 앱 로그인</text>
+    <text x="776" y="310" font-size="11.5" fill="#141413">/api 보호 · 호출 제한</text>
+    <text x="776" y="328" font-size="11.5" fill="#141413">프로필 저장</text>
   </g>
   <text x="24" y="372" font-size="11.5" fill="#52514e">마일스톤 하나 = 티켓 여러 장 · 티켓은 영역(BE · LLM · FE · DevOps · QA)별로 담당</text>
 </svg>
