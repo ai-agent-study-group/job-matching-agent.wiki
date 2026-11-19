@@ -68,7 +68,7 @@
     <rect x="392" y="248" width="160" height="96" rx="8" fill="#fab219" fill-opacity="0.1" stroke="#fab219" stroke-width="1.75"/>
     <text x="408" y="270" font-weight="600" fill="#141413">M3 · JMA 앱 · 검색</text>
     <text x="408" y="292" font-size="11.5" fill="#141413">프로필 · 검색 agent</text>
-    <text x="408" y="310" font-size="11.5" fill="#141413">화면 흐름 · 프로필 · 조건</text>
+    <text x="408" y="310" font-size="11.5" fill="#141413">화면 · 로그인 · /api 보호</text>
     <text x="408" y="328" font-size="11.5" fill="#141413">웹에서 공고 목록까지</text>
   </g>
   <g id="m4">
@@ -80,10 +80,10 @@
   </g>
   <g id="m5">
     <rect x="760" y="248" width="160" height="96" rx="8" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="1.75"/>
-    <text x="776" y="270" font-weight="600" fill="#141413">M5 · 로그인 · 운영</text>
-    <text x="776" y="292" font-size="11.5" fill="#141413">JMA 앱 로그인</text>
-    <text x="776" y="310" font-size="11.5" fill="#141413">/api 보호 · 호출 제한</text>
-    <text x="776" y="328" font-size="11.5" fill="#141413">프로필 저장</text>
+    <text x="776" y="270" font-weight="600" fill="#141413">M5 · 저장 · 운영</text>
+    <text x="776" y="292" font-size="11.5" fill="#141413">프로필 저장</text>
+    <text x="776" y="310" font-size="11.5" fill="#141413">/api 호출 제한</text>
+    <text x="776" y="328" font-size="11.5" fill="#141413">보관 · 삭제 방침</text>
   </g>
   <text x="24" y="372" font-size="11.5" fill="#52514e">마일스톤 하나 = 티켓 여러 장 · 티켓은 영역(BE · LLM · FE · DevOps · QA)별로 담당</text>
 </svg>
