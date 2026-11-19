@@ -49,35 +49,51 @@
 ![진행 방식 · 로드맵 → 티켓 → PR](assets/structure/roadmap.svg)
 *진행 방식 · 로드맵 → 티켓 → PR*
 
-| 마일스톤 | 끝나면 되는 것 | BE · LLM · DevOps | FE |
-| --- | --- | --- | --- |
-| [M1 뼈대](https://github.com/ai-agent-study-group/job-matching-agent/milestone/5) (완료) | 로컬에서 MCP 도구로 공고 검색 | 도메인, 출처 어댑터, CI, 개발 환경, 첫 MCP 도구와 프로필 agent | Next.js 기본 세팅 |
-| [M2 MCP 도구 · 배포](https://github.com/ai-agent-study-group/job-matching-agent/milestone/7) | claude.ai에서 로그인하고 공고 검색 | #39 `/mcp` 로그인, #48 배포, #49 Logfire | 없음 (MCP 채널은 화면이 없음) |
-| [M3 JMA 앱 · 검색](https://github.com/ai-agent-study-group/job-matching-agent/milestone/8) | 웹에서 이력서 올리기 → 프로필 보기 → 조건 고르기 → 공고 목록 | #61 프로필 도메인 → #72 프로필 agent · 평가, #74 요청 흐름, #69 검색, #44 이력서 파일 | #73 화면 흐름 → #75 프로필 · 조건 화면, #53 검색 화면, #24 FE 가이드 |
-| [M4 JMA 앱 · 매칭](https://github.com/ai-agent-study-group/job-matching-agent/milestone/10) | 공고마다 점수와 요건별 근거 | #51 공고 정리, #68 → #70 매칭, #71 공고 · 임베딩 저장 | #76 결과 화면 |
-| [M5 로그인 · 운영](https://github.com/ai-agent-study-group/job-matching-agent/milestone/9) | 로그인한 사용자만 쓰고, 프로필이 저장됨 | #63 `/api` 보호 | #63 로그인 화면 |
+**[M1 뼈대](https://github.com/ai-agent-study-group/job-matching-agent/milestone/5)** (완료)
+
+목적: 로컬에서 MCP 도구로 공고를 검색한다.
+
+**[M2 MCP 도구 · 배포](https://github.com/ai-agent-study-group/job-matching-agent/milestone/7)**
+
+기간: ~ 11/24 (제안)  
+목적: claude.ai · ChatGPT에서 로그인하고 공고를 검색한다.
+
+- BE: #39 `/mcp` 로그인 (WorkOS)
+- DevOps: #48 Railway 배포, #49 Logfire 기록
+- LLM · FE: 없음
+
+**[M3 JMA 앱 · 검색](https://github.com/ai-agent-study-group/job-matching-agent/milestone/8)**
+
+기간: 11/24 ~ 12/15 (제안)  
+목적: 웹에서 이력서를 올려 프로필을 보고, 조건을 골라 공고 목록을 받는다.
+
+- BE: #61 프로필 도메인, #74 요청 흐름 정하기, #69 검색 입력에 사용자 조건 받기, #44 이력서 파일 받기
+- LLM: #72 프로필 agent · 변환 평가, #69 검색 agent 지시문
+- FE: #73 화면 흐름 → #75 프로필 · 조건 화면, #53 검색 화면, #24 FE 가이드
+- DevOps: 없음
+
+**[M4 JMA 앱 · 매칭](https://github.com/ai-agent-study-group/job-matching-agent/milestone/10)**
+
+기간: 12/15 ~ 1/12 (제안)  
+목적: 공고마다 점수와 요건별 근거를 보여 준다.
+
+- BE: #70 매칭 결과 도메인 · 값 비교 코드, #71 공고 · 임베딩 저장
+- LLM: #51 공고 정리 agent, #68 매칭 방식 조사 → #70 매칭 agent
+- FE: #76 매칭 결과 화면
+- DevOps: #71 PostgreSQL(pgvector) 띄우기
+
+**[M5 로그인 · 운영](https://github.com/ai-agent-study-group/job-matching-agent/milestone/9)**
+
+기간: 1/12 ~ 1/26 (제안)  
+목적: 로그인한 사용자만 JMA 앱을 쓰고, 프로필이 저장된다.
+
+- BE: #63 `/api` 토큰 검사. 프로필 저장 · 호출 제한은 #74가 정해지면 티켓을 만듦
+- FE: #63 로그인 화면
+- LLM · DevOps: 아직 티켓 없음
 
 - FE 일은 API가 생겨야 생김. 티켓에서 응답 모양(예시 JSON)이 정해지면 FE는 목 데이터로 먼저 만들고, merge 뒤 실제 API로 바꿈
 - M3는 #61(프로필 도메인)과 #73(화면 흐름)이 먼저. #74(요청 흐름)가 정해져야 #69 · #70 설계가 끝남
 - M4는 M3에서 프로필과 검색이 돌아가고 평가(#72)로 도메인을 확인한 뒤 시작
-
-마일스톤마다 헥사고날 그림에서 바뀌거나 새로 생기는 곳 (주황 배지는 티켓 번호). 눌러서 고르기: [헥사고날 마일스톤](https://claude.ai/artifact/UajgVp2bJND2zsSaeK98SG)
-
-**M2 MCP 도구 · 배포**
-
-[![M2에서 바뀌는 곳: mcp/server.py, inbound/auth.py, WorkOS, main.py](assets/milestone/hexagon-m2.png)](assets/milestone/hexagon-m2.png)
-
-**M3 JMA 앱 · 검색**
-
-[![M3에서 바뀌는 곳: 도메인 criteria.py · profile.py, 프로필 · 검색 agent, 검색 포트, /api 라우트, FE 화면](assets/milestone/hexagon-m3.png)](assets/milestone/hexagon-m3.png)
-
-**M4 JMA 앱 · 매칭**
-
-[![M4에서 바뀌는 곳: 도메인 job.py · match.py, 공고 정리 · 매칭 agent, Repository와 PostgreSQL, Embedder, FE 결과 화면](assets/milestone/hexagon-m4.png)](assets/milestone/hexagon-m4.png)
-
-**M5 로그인 · 운영**
-
-[![M5에서 바뀌는 곳: inbound/auth.py, /api 라우트, WorkOS, FE 로그인](assets/milestone/hexagon-m5.png)](assets/milestone/hexagon-m5.png)
 
 티켓을 만드는 방식
 
