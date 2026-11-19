@@ -46,8 +46,18 @@
 
 ### 진행 방식 (로드맵 → 티켓 → PR)
 
-![진행 방식 · 로드맵 → 티켓 → PR · 로드맵은 초안](assets/structure/roadmap.svg)
-*진행 방식 · 로드맵 → 티켓 → PR · 로드맵은 초안*
+![진행 방식 · 로드맵 → 티켓 → PR](assets/structure/roadmap.svg)
+*진행 방식 · 로드맵 → 티켓 → PR*
+
+| 마일스톤 | BE · LLM · DevOps | FE |
+| --- | --- | --- |
+| [M1 뼈대](https://github.com/ai-agent-study-group/job-matching-agent/milestone/5) (완료) | 도메인, 출처 어댑터, CI, 개발 환경, 첫 MCP 도구와 프로필 agent | Next.js 기본 세팅 |
+| [M2 MCP 도구 · 배포](https://github.com/ai-agent-study-group/job-matching-agent/milestone/7) | #39 `/mcp` 로그인, #48 배포, #49 Logfire | 없음 (MCP 채널은 화면이 없음) |
+| [M3 JMA 앱](https://github.com/ai-agent-study-group/job-matching-agent/milestone/8) | #61 프로필 도메인 → #72 프로필 agent · 평가, #74 요청 흐름, #69 검색, #51 공고 정리, #68 → #70 매칭, #44 이력서 파일 | #73 화면 흐름 → #75 프로필 · 조건 화면, #53 검색 화면, #76 결과 화면 |
+| [M4 로그인 · 저장](https://github.com/ai-agent-study-group/job-matching-agent/milestone/9) | #63 `/api` 보호, #71 공고 · 임베딩 저장 | #63 로그인 화면 |
+
+- FE 일은 API가 생겨야 생김. 티켓에서 응답 모양(예시 JSON)이 정해지면 FE는 목 데이터로 먼저 만들고, merge 뒤 실제 API로 바꿈
+- M3는 #61(프로필 도메인)과 #73(화면 흐름)이 먼저. #74(요청 흐름)가 정해져야 #69 · #70 설계가 끝남
 
 티켓을 만드는 방식
 

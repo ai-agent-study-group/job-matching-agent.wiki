@@ -27,7 +27,7 @@
   <g id="step-roadmap">
     <rect x="24" y="76" width="150" height="48" rx="8" fill="#2e9e6a" fill-opacity="0.1" stroke="#2e9e6a" stroke-width="1.75"/>
     <text x="99" y="96" text-anchor="middle" font-weight="600" fill="#141413">로드맵</text>
-    <text x="99" y="113" text-anchor="middle" font-size="11.5" fill="#52514e">마일스톤 (아래 초안)</text>
+    <text x="99" y="113" text-anchor="middle" font-size="11.5" fill="#52514e">마일스톤 (아래)</text>
   </g>
   <g id="step-ticket">
     <rect x="206" y="76" width="150" height="48" rx="8" fill="#2e9e6a" fill-opacity="0.1" stroke="#2e9e6a" stroke-width="1.75"/>
@@ -48,7 +48,7 @@
     <rect x="206" y="148" width="332" height="40" rx="8" fill="#2e9e6a" fill-opacity="0.1" stroke="#2e9e6a" stroke-width="1.75"/>
     <text x="372" y="172" text-anchor="middle" font-size="12" fill="#141413">주간 회의 (화 18:00) · 진행 확인 · 다음 티켓</text>
   </g>
-  <text x="116" y="236" font-size="12" font-weight="600" fill="#52514e">로드맵 초안 (예시) · 색은 전체 구조와 같음 (회색 코드 · 보라 MCP 서버 · 주황 agent · 파랑 도구)</text>
+  <text x="116" y="236" font-size="12" font-weight="600" fill="#52514e">로드맵 · 마일스톤마다 BE · LLM · FE · DevOps 티켓이 같이 들어감</text>
   <g id="m1">
     <rect x="24" y="248" width="160" height="96" rx="8" fill="#c3c2b7" fill-opacity="0.25" stroke="none"/>
     <text x="40" y="270" font-weight="600" fill="#141413">M1 · 뼈대</text>
@@ -59,23 +59,23 @@
   <g id="m2">
     <rect x="208" y="248" width="160" height="96" rx="8" fill="#8b5cf6" fill-opacity="0.1" stroke="#8b5cf6" stroke-width="1.75"/>
     <text x="224" y="270" font-weight="600" fill="#141413">M2 · MCP 도구 · 배포</text>
-    <text x="224" y="292" font-size="11.5" fill="#141413">MCP 도구 3개</text>
-    <text x="224" y="310" font-size="11.5" fill="#141413">원격 배포 · 인증</text>
+    <text x="224" y="292" font-size="11.5" fill="#141413">MCP 도구 4개</text>
+    <text x="224" y="310" font-size="11.5" fill="#141413">원격 배포 · /mcp 로그인</text>
     <text x="224" y="328" font-size="11.5" fill="#141413">Claude · ChatGPT에 연결</text>
   </g>
   <g id="m3">
     <rect x="392" y="248" width="160" height="96" rx="8" fill="#fab219" fill-opacity="0.1" stroke="#fab219" stroke-width="1.75"/>
-    <text x="408" y="270" font-weight="600" fill="#141413">M3 · agent</text>
-    <text x="408" y="292" font-size="11.5" fill="#141413"/>
-    <text x="408" y="310" font-size="11.5" fill="#141413">프로필 · 공고 정리 · 매칭</text>
-    <text x="408" y="328" font-size="11.5" fill="#141413">/api · 작업 ID</text>
+    <text x="408" y="270" font-weight="600" fill="#141413">M3 · JMA 앱</text>
+    <text x="408" y="292" font-size="11.5" fill="#141413">프로필 · 검색 agent</text>
+    <text x="408" y="310" font-size="11.5" fill="#141413">공고 정리 · 매칭 agent</text>
+    <text x="408" y="328" font-size="11.5" fill="#141413">/api · FE 화면</text>
   </g>
   <g id="m4">
     <rect x="576" y="248" width="160" height="96" rx="8" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="1.75"/>
-    <text x="592" y="270" font-weight="600" fill="#141413">M4 · 다듬기</text>
-    <text x="592" y="292" font-size="11.5" fill="#141413"/>
-    <text x="592" y="310" font-size="11.5" fill="#141413"/>
-    <text x="592" y="328" font-size="11.5" fill="#141413">도구 설명 다듬기</text>
+    <text x="592" y="270" font-weight="600" fill="#141413">M4 · 로그인 · 저장</text>
+    <text x="592" y="292" font-size="11.5" fill="#141413">JMA 앱 로그인</text>
+    <text x="592" y="310" font-size="11.5" fill="#141413">/api 보호</text>
+    <text x="592" y="328" font-size="11.5" fill="#141413">공고 · 임베딩 DB 저장</text>
   </g>
   <text x="24" y="372" font-size="11.5" fill="#52514e">마일스톤 하나 = 티켓 여러 장 · 티켓은 영역(BE · LLM · FE · DevOps · QA)별로 담당</text>
 </svg>
