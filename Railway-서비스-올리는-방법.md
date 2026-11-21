@@ -1,7 +1,7 @@
 
 ## Railway 배포 및 MCP endpoint 검증
 
-해당 이슈 페이지: #48 https://github.com/ai-agent-study-group/job-matching-agent/issues/48
+해당 이슈 페이지: [이슈 48번](https://github.com/ai-agent-study-group/job-matching-agent/issues/48)
 
 
 ### 환경 변수 및 Public Domain
