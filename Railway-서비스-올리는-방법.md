@@ -1,6 +1,8 @@
 
 ## Railway 배포 및 MCP endpoint 검증
 
+해당 이슈 페이지: https://github.com/ai-agent-study-group/job-matching-agent/issues/48
+
 ### 환경 변수 및 Public Domain
 
 - Railway Shared Variables에 `LLM_MODEL`, `OPENAI_API_KEY`를 설정했습니다.
