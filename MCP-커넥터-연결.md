@@ -46,6 +46,27 @@ codex mcp add jma --url https://jma.up.railway.app/mcp
 codex mcp login jma
 ```
 
+## 직접 불러 보기
+
+AI 앱 없이 도구를 하나씩 불러 보려면 MCP Inspector를 씁니다. 배포한 뒤 서버를 확인할 때 씁니다.
+
+```bash
+npx @modelcontextprotocol/inspector
+```
+
+1. 브라우저에 Inspector 화면이 열립니다.
+2. Transport Type은 **Streamable HTTP**, URL에는 `https://jma.up.railway.app/mcp`를 넣습니다.
+3. **Connect**를 누르고 Google 계정으로 로그인합니다.
+4. **Tools** 탭에서 **List Tools**를 누르면 도구 네 개가 보입니다.
+5. 도구를 고르고 값을 넣은 뒤 **Run Tool**을 누릅니다.
+
+| 도구 | 넣을 값 |
+| --- | --- |
+| `list_sources` | 없음 |
+| `get_usage` | source: `arbeitsagentur` |
+| `search_jobs` | source: `arbeitsagentur`, params: `{"keywords": ["Data Analyst"], "locations": ["Berlin"]}` |
+| `get_job` | source: `arbeitsagentur`, posting_id: `search_jobs` 결과의 `id` |
+
 ## 확인
 
 AI 앱에 아래처럼 물어보고, 공고 목록이 나오면 된 것입니다.
@@ -70,3 +91,4 @@ JMA로 베를린의 Data Analyst 공고를 찾아 줘
 - [ChatGPT MCP 서버 추가](https://developers.openai.com/api/docs/guides/developer-mode)
 - [Claude Code MCP](https://code.claude.com/docs/en/mcp)
 - [Codex MCP](https://learn.chatgpt.com/docs/extend/mcp?surface=cli)
+- [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector)
