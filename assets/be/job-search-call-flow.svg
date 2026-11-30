@@ -1,5 +1,5 @@
 <!-- 색은 헥사고날 폴더 그림과 같음: 초록 = 어댑터 · 파랑 = 애플리케이션(service) · 회색 = 바깥. 실선 = 호출, 점선 = 돌려받는 값, 주황 숫자 = #79에서 바뀌는 단계 -->
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="830" viewBox="0 0 960 830" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', sans-serif" font-size="12.5" role="img" aria-label="FE가 SearchRequest를 보내면 route.py가 검사하고 검색 agent에 넘기고, 검색 agent가 list_sources와 get_usage로 출처의 params 형식을 받은 뒤 SearchRequest 값으로 params를 채워 search_jobs를 부르는 14단계 호출 흐름. 바뀌는 단계는 2, 3, 8">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="830" viewBox="0 0 960 830" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', sans-serif" font-size="12.5" role="img" aria-label="FE가 JobSearch를 보내면 route.py가 검사하고 검색 agent에 넘기고, 검색 agent가 list_sources와 get_usage로 출처의 params 형식을 받은 뒤 받은 값으로 params를 채워 search_jobs를 부르는 14단계 호출 흐름. 바뀌는 단계는 2, 3, 8">
   <defs>
     <marker id="sr-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0 0L10 5L0 10z" fill="#59626e"/>
@@ -20,7 +20,7 @@
     </style>
   </defs>
   <rect width="100%" height="100%" rx="10" fill="#ffffff"/>
-  <text x="24" y="34" font-size="15" font-weight="700" fill="#1f2328">호출 흐름: SearchRequest를 받고 → 검색 agent가 출처 형식에 맞춰 params를 채워 → 검색</text>
+  <text x="24" y="34" font-size="15" font-weight="700" fill="#1f2328">호출 흐름: JobSearch를 받고 → 검색 agent가 출처 형식에 맞춰 params를 채워 → 검색</text>
   <text x="24" y="56" font-size="12" fill="#68717c">실선 화살표 = 호출 · 점선 화살표 = 돌려받는 값 · 숫자 = 순서 · <tspan fill="#b35c00" font-weight="700">주황 숫자 = #79에서 바뀌는 단계</tspan> · 나머지는 지금 코드 그대로</text>
 
   <!-- 참여자 -->
@@ -56,16 +56,16 @@
 
   <line class="call" x1="95" y1="196" x2="271" y2="196" marker-end="url(#sr-arrow)"/>
   <g class="num"><circle cx="112" cy="196" r="9"/><text x="112" y="200">1</text></g>
-  <text x="128" y="188" class="lbl mono" font-size="11.5">POST {qualifications, conditions}</text>
+  <text x="128" y="188" class="lbl mono" font-size="11.5">POST {profile, conditions}</text>
 
   <path class="call" d="M275 226 H315 V250 H279" marker-end="url(#sr-arrow)"/>
   <g class="num new"><circle cx="292" cy="226" r="9"/><text x="292" y="230">2</text></g>
-  <text x="325" y="236" class="new-lbl">SearchRequest 검사</text>
+  <text x="325" y="236" class="new-lbl">JobSearch 검사</text>
   <text x="325" y="252" class="sub">직무명 없음 · conditions 없음 · 모르는 키 → 422 (agent까지 안 감)</text>
 
   <line class="call" x1="275" y1="286" x2="471" y2="286" marker-end="url(#sr-arrow)"/>
   <g class="num new"><circle cx="292" cy="286" r="9"/><text x="292" y="290">3</text></g>
-  <text x="308" y="278" class="new-lbl">SearchRequest JSON을 사용자 메시지로</text>
+  <text x="308" y="278" class="new-lbl">검색에 쓰는 값만 골라 메시지로 (search_message)</text>
 
   <!-- 2. 출처 고르기 · 사용법 읽기 -->
   <g class="phase"><rect x="16" y="316" width="928" height="24" rx="6"/><text x="28" y="333">2. 출처 고르기 · 사용법 읽기</text></g>
@@ -89,7 +89,7 @@
 
   <path class="call" d="M475 580 H515 V604 H479" marker-end="url(#sr-arrow)"/>
   <g class="num new"><circle cx="492" cy="580" r="9"/><text x="492" y="584">8</text></g>
-  <text x="525" y="590" class="new-lbl">SearchRequest 값 + 스키마로 params를 채움</text>
+  <text x="525" y="590" class="new-lbl">받은 값 + 스키마로 params를 채움</text>
   <text x="525" y="606" class="sub">프롬프트의 입력 설명만 #79 · 잘 채우게 하는 지시는 #80</text>
 
   <line class="call" x1="475" y1="640" x2="681" y2="640" marker-end="url(#sr-arrow)"/>
