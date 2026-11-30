@@ -146,10 +146,10 @@ job-matching-agent/
 
 | 도메인 | 파일 | 만드는 곳 | 쓰는 곳 | 들어갈 내용 (초안) |
 | --- | --- | --- | --- | --- |
-| `Profile` (이력) | `profile.py` | 프로필 agent (JMA 앱) | 매칭 agent, 화면(수정) | 경력 항목(회사, 기간, 역할, 한 일), 기술 스택, 언어 |
+| `Profile` (이력) | `profile.py` | 프로필 agent (JMA 앱) | 매칭 agent, 화면(수정) | 직무명, 경력 항목(회사, 기간, 역할, 한 일), 학력, 기술 스택, 언어 |
 | `JobSearch` (검색 입력) | `search.py` | JMA 앱: 사용자가 고친 `Profile` + 사용자가 고른 `Conditions` (#79) | 검색 agent 입력 (`/api/search`). 검색 agent가 출처별 `search_jobs` 검색 조건으로 바꿈. MCP 채널은 AI 앱의 LLM이 검색 조건을 직접 채움 | 프로필(직무명 · 언어 · 경력), 근무지 · 고용 형태 · 근무 방식 |
 | `JobPosting` (공고 원문) | `job.py` | 출처 어댑터 | `search_jobs` · `get_job` 응답, 공고 정리 agent | 출처, 공고 id, 회사, 직무명, 원문 링크, 근무지, 본문 |
-| `JD` (정리본) | `job.py` | 공고 정리 agent | 매칭 agent | 필수 요건, 우대 요건, 기술 스택, 언어, 최소 연차 |
+| `JD` (정리본) | `job.py` | 공고 정리 agent | 매칭 agent | 직무명, 언어, 최소 연차, 제공 조건(근무지 · 고용 형태 · 근무 방식), 필수 · 우대 요건 문장, 기술 스택 (#90) |
 | `MatchResult` (매칭 결과) | `match.py` | 매칭 agent + 점수 코드 | FE 화면 (저장 여부는 DevOps-6) | 요건별 판정(충족 · 부분 충족 · 미충족)과 근거 이력 항목, 점수, 언어 · 근무지 · 연차 필터 결과 |
 | `Source` (출처 정보) | `source.py` | `RegistryService` (이름 · 설명은 출처 어댑터가 정함) | `list_sources` 응답 | 출처 이름, 어떤 공고를 다루는지 설명 |
 
