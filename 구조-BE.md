@@ -31,7 +31,8 @@ BE는 헥사고날 아키텍처(포트와 어댑터)로 짰고, 아래 1. 폴더
 job-matching-agent/
 ├─ src/
 │  ├─ domain/                    # 안쪽 공용어 (BE-3)
-│  │  ├─ profile.py              #   Profile · SearchQuery (이력 · 검색 조건)
+│  │  ├─ criteria.py             #   Qualifications · Conditions · SearchRequest (경력 수준 · 언어 · 검색 조건)
+│  │  ├─ profile.py              #   Profile (이력)
 │  │  ├─ job.py                  #   JobPosting (공고 원문) · JD (정리본)
 │  │  ├─ match.py                #   MatchResult (매칭 결과)
 │  │  └─ source.py               #   Source (출처 이름 · 설명)
@@ -49,7 +50,7 @@ job-matching-agent/
 │  │  ├─ inbound/                # 들어오는 쪽
 │  │  │  ├─ api/                 #   FE용 /api: route.py · dto.py
 │  │  │  ├─ mcp/                 #   /mcp: server.py (port/inbound 함수를 도구로 등록)
-│  │  │  └─ agent/               #   우리 agent: profile.py · job.py(공고 정리) · match.py · dto.py(필요할 때만)
+│  │  │  └─ agent/               #   우리 agent: profile.py · search.py(검색) · job.py(공고 정리) · match.py
 │  │  └─ outbound/               # 나가는 쪽
 │  │     ├─ source/              #   JobSource 구현
 │  │     │  ├─ api/              #     greenhouse/ · arbeitsagentur/ (client.py · dto.py)
@@ -146,7 +147,7 @@ job-matching-agent/
 | 도메인 | 파일 | 만드는 곳 | 쓰는 곳 | 들어갈 내용 (초안) |
 | --- | --- | --- | --- | --- |
 | `Profile` (이력) | `profile.py` | 프로필 agent (JMA 앱) | 매칭 agent, 화면(수정) | 경력 항목(회사, 기간, 역할, 한 일), 기술 스택, 언어 |
-| `SearchQuery` (검색 조건) | `profile.py` | JMA 앱: 프로필 agent / MCP: AI 앱의 LLM | `search_jobs` 입력 | 직무 · 기술 키워드, 희망 근무지 |
+| `SearchRequest` (검색 입력) | `criteria.py` | JMA 앱: `Profile`의 `Qualifications` + 사용자가 고른 `Conditions` (#79) | 검색 agent 입력 (`/api/search`). 검색 agent가 출처별 `search_jobs` 검색 조건으로 바꿈. MCP 채널은 AI 앱의 LLM이 검색 조건을 직접 채움 | 경력 수준 · 언어, 찾는 직무 · 근무지 · 고용 형태 · 근무 방식 |
 | `JobPosting` (공고 원문) | `job.py` | 출처 어댑터 | `search_jobs` · `get_job` 응답, 공고 정리 agent | 출처, 공고 id, 회사, 직무명, 원문 링크, 근무지, 본문 |
 | `JD` (정리본) | `job.py` | 공고 정리 agent | 매칭 agent | 필수 요건, 우대 요건, 기술 스택, 언어, 최소 연차 |
 | `MatchResult` (매칭 결과) | `match.py` | 매칭 agent + 점수 코드 | FE 화면 (저장 여부는 DevOps-6) | 요건별 판정(충족 · 부분 충족 · 미충족)과 근거 이력 항목, 점수, 언어 · 근무지 · 연차 필터 결과 |
