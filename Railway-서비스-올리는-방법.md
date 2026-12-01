@@ -11,7 +11,7 @@
 - MCP endpoint:
 
 ```text
-https://job-matching-agent-production-7884928e.up.railway.app/mcp
+https://jma-api.up.railway.app/mcp
 ```
 
 ### Health check
@@ -19,7 +19,7 @@ https://job-matching-agent-production-7884928e.up.railway.app/mcp
 실행 명령:
 
 ```bash
-curl https://job-matching-agent-production-7884928e.up.railway.app/health
+curl https://jma-api.up.railway.app/health
 ```
 
 출력:
@@ -35,7 +35,7 @@ curl https://job-matching-agent-production-7884928e.up.railway.app/health
 실행 명령:
 
 ```bash
-curl https://job-matching-agent-production-7884928e.up.railway.app/mcp
+curl https://jma-api.up.railway.app/mcp
 ```
 
 출력:

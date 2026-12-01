@@ -4,7 +4,7 @@ AI 앱에 JMA의 MCP 서버를 연결하는 방법입니다.
 
 | 항목 | 값 |
 | --- | --- |
-| 서버 주소 | `https://jma.up.railway.app/mcp` |
+| 서버 주소 | `https://jma-api.up.railway.app/mcp` |
 | 로그인 | Google 계정. 처음 로그인하면 가입까지 같이 됨 |
 | 연결 뒤 보이는 도구 | `list_sources`, `get_usage`, `search_jobs`, `get_job` |
 
@@ -12,7 +12,7 @@ AI 앱에 JMA의 MCP 서버를 연결하는 방법입니다.
 
 1. [claude.ai/customize/connectors](https://claude.ai/customize/connectors)를 엽니다.
 2. **+ Add** → **Add custom connector**를 누릅니다.
-3. 이름에 `JMA`, 주소에 `https://jma.up.railway.app/mcp`를 넣고 **Continue**를 누릅니다.
+3. 이름에 `JMA`, 주소에 `https://jma-api.up.railway.app/mcp`를 넣고 **Continue**를 누릅니다.
 4. 나머지는 기본값 그대로 두고 **Add**를 누릅니다. OAuth 클라이언트 ID는 넣지 않습니다.
 5. 로그인 창이 뜨면 Google 계정으로 로그인합니다.
 6. 채팅 화면 왼쪽 아래 **+** → **Connectors**에서 JMA를 켭니다.
@@ -23,7 +23,7 @@ AI 앱에 JMA의 MCP 서버를 연결하는 방법입니다.
 
 1. [chatgpt.com/plugins](https://chatgpt.com/plugins)를 엽니다. 웹에서만 됩니다.
 2. **+** → **Add custom MCP server**를 누릅니다.
-3. 이름에 `JMA`, Server URL에 `https://jma.up.railway.app/mcp`를 넣습니다.
+3. 이름에 `JMA`, Server URL에 `https://jma-api.up.railway.app/mcp`를 넣습니다.
 4. 인증은 **OAuth**를 고릅니다.
 5. 경고에 동의하고 **Create as a plugin**을 누릅니다.
 6. 만든 플러그인을 설치하고 Google 계정으로 로그인합니다.
@@ -34,7 +34,7 @@ AI 앱에 JMA의 MCP 서버를 연결하는 방법입니다.
 ## Claude Code
 
 ```bash
-claude mcp add --transport http jma https://jma.up.railway.app/mcp
+claude mcp add --transport http jma https://jma-api.up.railway.app/mcp
 ```
 
 Claude Code 안에서 `/mcp`를 치고 `jma`를 골라 로그인합니다.
@@ -42,7 +42,7 @@ Claude Code 안에서 `/mcp`를 치고 `jma`를 골라 로그인합니다.
 ## Codex
 
 ```bash
-codex mcp add jma --url https://jma.up.railway.app/mcp
+codex mcp add jma --url https://jma-api.up.railway.app/mcp
 codex mcp login jma
 ```
 
@@ -55,7 +55,7 @@ npx @modelcontextprotocol/inspector
 ```
 
 1. 브라우저에 Inspector 화면이 열립니다.
-2. Transport Type은 **Streamable HTTP**, URL에는 `https://jma.up.railway.app/mcp`를 넣습니다.
+2. Transport Type은 **Streamable HTTP**, URL에는 `https://jma-api.up.railway.app/mcp`를 넣습니다.
 3. **Connect**를 누르고 Google 계정으로 로그인합니다.
 4. **Tools** 탭에서 **List Tools**를 누르면 도구 네 개가 보입니다.
 5. 도구를 고르고 값을 넣은 뒤 **Run Tool**을 누릅니다.
