@@ -49,6 +49,7 @@
 
 * [[구조 DevOps]]
 * [[Ticket 49 ‐ Logfire]]
+* [[Logfire 모니터링 및 대시보드 가이드]]
 * [[Railway 서비스 올리는 방법]]
 
 **기획·품질(PO/QA)**
