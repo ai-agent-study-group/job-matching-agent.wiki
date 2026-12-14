@@ -1,8 +1,8 @@
 ## 1. 작업 개요
 
-- 관련 이슈: [[#92](https://github.com/ai-agent-study-group/job-matching-agent/issues/92)](https://github.com/ai-agent-study-group/job-matching-agent/issues/92)
-- 관련 PR: [[#126](https://github.com/ai-agent-study-group/job-matching-agent/pull/126)](https://github.com/ai-agent-study-group/job-matching-agent/pull/126)
-- 후속 이슈: [[#72](https://github.com/ai-agent-study-group/job-matching-agent/issues/72)](https://github.com/ai-agent-study-group/job-matching-agent/issues/72)
+- 관련 이슈: [#92](https://github.com/ai-agent-study-group/job-matching-agent/issues/92)
+- 관련 PR: [#126](https://github.com/ai-agent-study-group/job-matching-agent/pull/126)
+- 후속 이슈: [#72](https://github.com/ai-agent-study-group/job-matching-agent/issues/72)
 - 작성일: 2026-12-13
 
 ### 작업 목적
