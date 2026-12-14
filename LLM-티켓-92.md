@@ -1,25 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><h2><span>1. 작업 개요</span></h2><ul><li><p><span>관련 이슈: </span><a href="https://github.com/ai-agent-study-group/job-matching-agent/issues/92"><span>#92</span></a></p></li><li><p><span>관련 PR: </span><a href="https://github.com/ai-agent-study-group/job-matching-agent/pull/126"><span>#126</span></a></p></li><li><p><span>후속 이슈: </span><a href="https://github.com/ai-agent-study-group/job-matching-agent/issues/72"><span>#72</span></a></p></li><li><p><span>작성일: 2026-12-13</span></p></li></ul><h3><span>작업 목적</span></h3><ul><li><p><span>Profile Agent의 이력서 정보 추출 성능을 정량적으로 평가하기 위한 Evaluation Framework 구축.</span></p></li><li><p><span>필드별 평가 기준 정의 및 Ground Truth 기반 자동 채점 구현.</span></p></li><li><p><span>Prompt 및 LLM 모델 변경에 따른 성능 비교를 위한 Baseline 확보.</span></p></li></ul><h2><span>2. Evaluation Dataset</span></h2><p><span>실제 이력서와 유사한 가상의 영어 이력서 12개 및 Ground Truth Profile 구축.</span></p>
-Case | 직군
--- | --
-01 | Data Analyst
-02 | Software Developer
-03 | Backend Developer
-04 | Accounts Receivable Clerk
-05 | Registered Nurse
-06 | Logistics Coordinator
-07 | Junior Data Analyst / Intern
-08 | Freelance Developer
-09 | Research Scientist
-10 | Sales Operations Specialist
-11 | Automation Engineer
-12 | Project Manager
-
-<h3><span>Agent 실행 및 평가</span></h3><p><span>Repository 최상위에 </span><code><span>.env</span></code><span>가 있는 경우:</span></p><pre><code><span>cd backend
-uv run --env-file ../.env python -m evals.profile.run --generate</span></code></pre><h3><span>기존 Output 재평가</span></h3><pre><code><span>uv run python -m evals.profile.run</span></code></pre><p><span>저장된 Output 평가 시 LLM API 호출 및 비용 없음.</span></p><p><span>새 모델 또는 Prompt 평가 시 기존 outputs 폴더를 별도로 보존하고 새로운 Output 생성.</span></p><h2><span>10. 테스트 결과</span></h2><ul><li><p><span>Evaluation Unit Test: 12 passed</span></p></li><li><p><span>전체 Unit Test: 146 passed</span></p></li><li><p><span>Ruff Lint: 통과</span></p></li><li><p><span>Ruff Format: 통과</span></p></li></ul><!--EndFragment-->
-</body>
-</html>## 1. 작업 개요
+## 1. 작업 개요
 
 - 관련 이슈: [[#92](https://github.com/ai-agent-study-group/job-matching-agent/issues/92)](https://github.com/ai-agent-study-group/job-matching-agent/issues/92)
 - 관련 PR: [[#126](https://github.com/ai-agent-study-group/job-matching-agent/pull/126)](https://github.com/ai-agent-study-group/job-matching-agent/pull/126)
